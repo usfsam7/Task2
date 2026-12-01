@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 env:
-  IMAGE_NAME: usfsam7/hello-docker
+  IMAGE_NAME: uccfvx/hello-docker
 
 jobs:
   build-and-push:
